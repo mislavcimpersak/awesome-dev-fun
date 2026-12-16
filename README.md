@@ -88,6 +88,7 @@ For now this is a really short list, so please contribute. Read [the guide](CONT
 - [eslint-plugin-replyguy](https://github.com/jlengstorf/eslint-plugin-replyguy) - The ESLint plugin you definitely didn’t ask for.
 - [HTPL Compiler](https://github.com/roveroniandrea/HTPLcompiler) - HTPL is a programming language based on HTML.
 - [redond-it](https://github.com/jazcarate/redond-it) - Remove the sharp edges of your website.
+- [browser-physics-smash-demo](https://github.com/yhlzluo/browser-physics-smash-demo) - Zero-dependency single-file HTML5 Canvas Silicone Pop It & Spiderweb Mirror Shatter playground with procedural Web Audio SFX.
 
 ## PHP
 

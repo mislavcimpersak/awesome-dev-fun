@@ -165,6 +165,7 @@ For now this is a really short list, so please contribute. Read [the guide](CONT
 - [Gosleap](https://github.com/koriroys/gosleap) - Make Ryan Gosling jump across your screen.
 - [nSnake](https://github.com/alexdantas/nSnake) - Snake game in terminal!
 - [tra.sh](https://github.com/Indexerrowaty/tra.sh) - tra.sh in your terminal!
+- [6767commits](https://github.com/smmariquit/6767commits) - Fakes commits until your GitHub graph spells 676767.
 
 ## DevOps
 - [No Code](https://github.com/kelseyhightower/nocode) - The best way to write secure and reliable applications. Write nothing; deploy nowhere.
